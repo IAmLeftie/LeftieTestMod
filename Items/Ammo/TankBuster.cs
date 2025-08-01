@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Ammo
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("Deals massive damage to a single target\nat the cost of air speed");
+            // Tooltip.SetDefault("Deals massive damage to a single target\nat the cost of air speed");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 99;
         }

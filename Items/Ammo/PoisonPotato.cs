@@ -9,8 +9,8 @@ namespace LeftieTestMod.Items.Ammo
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Poisoned Potato");
-            Tooltip.SetDefault("Applies poison on hit");
+            // DisplayName.SetDefault("Poisoned Potato");
+            // Tooltip.SetDefault("Applies poison on hit");
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 100;
         }
 

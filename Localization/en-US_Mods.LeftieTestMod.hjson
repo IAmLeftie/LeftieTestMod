@@ -1,0 +1,222 @@
+Tiles.PotatoHerb.MapEntry: Potato Plant
+
+Items: {
+	AnnihilatorRoundsAccessory: {
+		DisplayName: Annihilator Rounds
+		Tooltip:
+			'''
+			Increases damage and knockback of
+			bullets and cannonballs by 10%
+			"Raze Hell"
+			'''
+	}
+
+	BlackPowderAccessory: {
+		DisplayName: Black Powder
+		Tooltip: Moderately increases bullet and cannonball velocity
+	}
+
+	BuccaneerBagAccessory: {
+		DisplayName: Buccaneer's Bag
+		Tooltip:
+			'''
+			Increases velocity of cannonballs by 25%
+			Increases damage and knockback of cannonballs by 15%
+			15% chance not to consume cannonballs
+			Increases handcannon fire speed by 15%
+			Does not stack with its ingredients
+			'''
+	}
+
+	MagicPouchAccessory: {
+		DisplayName: Magic Pouch
+		Tooltip: 10% chance not to consume bullets and cannonballs
+	}
+
+	OperatorKitAccessory: {
+		DisplayName: Operator's Kit
+		Tooltip:
+			'''
+			Increases velocity of bullets by 25%
+			Increases damage and knockback of bullets by 15%
+			15% chance not to consume bullets
+			Increases bullet penetration
+			Does not stack with its ingredients
+			'''
+	}
+
+	CopperBullet: {
+		DisplayName: Copper Bullet
+		Tooltip: ""
+	}
+
+	FirePotato: {
+		DisplayName: Diablo Potato
+		Tooltip:
+			'''
+			Lights enemies on fire
+			"6.66M on the Scoville scale"
+			'''
+	}
+
+	LuminiteShell: {
+		DisplayName: Luminite Shell
+		Tooltip: Explodes into smaller shells
+	}
+
+	MortarShell: {
+		DisplayName: Mortar Shell
+		Tooltip: Flies very far
+	}
+
+	NanoShell: {
+		DisplayName: Nano Shell
+		Tooltip: Causes confusion and bounces back after hitting a wall
+	}
+
+	PoisonPotato: {
+		DisplayName: Poisoned Potato
+		Tooltip: Applies poison on hit
+	}
+
+	Potato: {
+		DisplayName: Potato
+		Tooltip: ""
+	}
+
+	ShrapnelBall: {
+		DisplayName: Shrapnel Ball
+		Tooltip: Explodes into smaller projectiles on hit
+	}
+
+	TankBuster: {
+		DisplayName: Tank Buster
+		Tooltip:
+			'''
+			Deals massive damage to a single target
+			at the cost of air speed
+			'''
+	}
+
+	TinBullet: {
+		DisplayName: Tin Bullet
+		Tooltip: ""
+	}
+
+	ShroomitePirateHat: {
+		DisplayName: Shroomite Corsair
+		Tooltip:
+			'''
+			15% increased cannonball damage
+			5% increased ranged critical strike chance
+			'''
+	}
+
+	BottledLava: {
+		DisplayName: Bottled Lava
+		Tooltip: How is it not melting?
+	}
+
+	BakedPotatoFood: {
+		DisplayName: Baked Potato
+		Tooltip: "{$CommonItemTooltip.MinorStats}"
+	}
+
+	AdamantiteAutocannon: {
+		DisplayName: Adamantite Autocannon
+		Tooltip: ""
+	}
+
+	BoomestStick: {
+		DisplayName: Boomest Stick
+		Tooltip: The sequel you never knew you needed
+	}
+
+	CobaltAutocannon: {
+		DisplayName: Cobalt Autocannon
+		Tooltip: ""
+	}
+
+	HellstoneCannon: {
+		DisplayName: Hellstone Cannon
+		Tooltip: Rising Phoenix
+	}
+
+	LooseCannon: {
+		DisplayName: The Loose Cannon
+		Tooltip: It reeks of scrumpy
+	}
+
+	MythrilAutocannon: {
+		DisplayName: Mythril Autocannon
+		Tooltip: ""
+	}
+
+	OrichalcumAutocannon: {
+		DisplayName: Orichalcum Autocannon
+		Tooltip: ""
+	}
+
+	PalladiumAutocannon: {
+		DisplayName: Palladium Autocannon
+		Tooltip: ""
+	}
+
+	PotatoCannon: {
+		DisplayName: Potato Cannon
+		Tooltip: A bit impractical right now, but maybe with some upgrades...
+	}
+
+	ShroomDragoon: {
+		DisplayName: Shroom Dragoon
+		Tooltip: 10% chance to not consume ammo
+	}
+
+	SpringLoadedPistol: {
+		DisplayName: Spring-Loaded Pistol
+		Tooltip: It's like a DIY project!
+	}
+
+	Spudnik2: {
+		DisplayName: Spudnik II
+		Tooltip: Sends our tubers to the final frontier
+	}
+
+	SubspaceEjector: {
+		DisplayName: Subspace Ejector
+		Tooltip:
+			'''
+			15% chance to not consume ammo
+			"It ejects WHAT!?"
+			'''
+	}
+
+	TitaniumAutocannon: {
+		DisplayName: Titanium Autocannon
+		Tooltip: ""
+	}
+
+	YeetCannon: {
+		DisplayName: Y.E.E.T.
+		Tooltip:
+			'''
+			25% chance to not consume ammo
+			"This &%$#@ empty!"
+			'''
+	}
+}
+
+Projectiles: {
+	CannonballExplosionProjectile.DisplayName: Cannonball Explosion Projectile
+	FirePotatoProjectile.DisplayName: Fire Potato Projectile
+	LuminiteShellProjectile.DisplayName: Luminite Shell Projectile
+	MiniShellProjectile.DisplayName: Mini Shell Projectile
+	MortarShellProjectile.DisplayName: Mortar Shell Projectile
+	NanoShellProjectile.DisplayName: Nano Shell Projectile
+	PoisonPotatoProjectile.DisplayName: Poison Potato Projectile
+	PotatoProjectile.DisplayName: Potato Projectile
+	ShrapnelBallProjectile.DisplayName: Shrapnel Ball Projectile
+	ShrapnelProjectile.DisplayName: Shrapnel Projectile
+	TankBusterProjectile.DisplayName: Tank Buster Projectile
+	TinBulletProjectile.DisplayName: Tin Bullet Projectile
+}

@@ -5,6 +5,7 @@ using Terraria;
 using Terraria.DataStructures;
 using Terraria.GameContent.Metadata;
 using Terraria.ID;
+using Terraria.Localization;
 using Terraria.ModLoader;
 using Terraria.ObjectData;
 
@@ -32,8 +33,8 @@ namespace LeftieTestMod.Tiles
 			TileID.Sets.IgnoredByGrowingSaplings[Type] = true;
 			TileMaterials.SetForTileId(Type, TileMaterials._materialsByName["Plant"]); // Make this tile interact with golf balls in the same way other plants do
 
-			ModTranslation name = CreateMapEntryName();
-			name.SetDefault("Potato");
+			LocalizedText name = CreateMapEntryName();
+			// name.SetDefault("Potato");
 			AddMapEntry(new Color(255, 174, 106), name);
 
 			TileObjectData.newTile.CopyFrom(TileObjectData.StyleAlch);
@@ -106,7 +107,7 @@ namespace LeftieTestMod.Tiles
 			offsetY = -2; // This is -1 for tiles using StyleAlch, but vanilla sets to -2 for herbs, which causes a slight visual offset between the placement preview and the placed tile. 
 		}
 
-		public override bool Drop(int i, int j)
+		public override bool CanDrop(int i, int j)/* tModPorter Note: Removed. Use CanDrop to decide if an item should drop. Use GetItemDrops to decide which item drops. Item drops based on placeStyle are handled automatically now, so this method might be able to be removed altogether. */
 		{
 			PlantStage stage = GetStage(i, j);
 

@@ -13,7 +13,7 @@ namespace LeftieTestMod.Projectiles
     {
 		public override void SetStaticDefaults()
 		{
-			DisplayName.SetDefault("Shrapnel");
+			// DisplayName.SetDefault("Shrapnel");
 			ProjectileID.Sets.TrailCacheLength[Projectile.type] = 5; // The length of old position to be recorded
 			ProjectileID.Sets.TrailingMode[Projectile.type] = 0; // The recording mode
 		}
@@ -34,7 +34,7 @@ namespace LeftieTestMod.Projectiles
 			AIType = ProjectileID.CrystalShard;
 		}
 
-        public override void OnHitNPC(NPC target, int damage, float knockback, bool crit)
+        public override void OnHitNPC(NPC target, NPC.HitInfo hit, int damageDone)
         {
             target.immune[Projectile.owner] = 5;
         }
@@ -56,7 +56,7 @@ namespace LeftieTestMod.Projectiles
 			return true;
 		}
 
-		public override void Kill(int timeLeft)
+		public override void OnKill(int timeLeft)
 		{
 			// This code and the similar code above in OnTileCollide spawn dust from the tiles collided with. SoundID.Item10 is the bounce sound you hear.
 			Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);
@@ -72,12 +72,12 @@ namespace LeftieTestMod.Projectiles
 		}
 
 		//Increase damage if wearing Shroomite Pirate Hat
-		public override void ModifyHitNPC(NPC target, ref int damage, ref float knockback, ref bool crit, ref int hitDirection)
+		public override void ModifyHitNPC(NPC target, ref NPC.HitModifiers modifiers)
 		{
 			//If the player is wearing the Shroomite Pirate Hat, add 15% of the projectile's damage to itself
 			if (Main.player[Projectile.owner].GetModPlayer<ModPlayerCostume>().hasShroomitePirateHat)
 			{
-				damage += (int)(damage * 0.15f);
+				target.damage += (int)(target.damage * 0.15f);
 			}
 		}
 	}

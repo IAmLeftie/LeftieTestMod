@@ -10,8 +10,8 @@ namespace LeftieTestMod.Items.Weapons
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("The Loose Cannon");
-            Tooltip.SetDefault("It reeks of scrumpy");
+            // DisplayName.SetDefault("The Loose Cannon");
+            // Tooltip.SetDefault("It reeks of scrumpy");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

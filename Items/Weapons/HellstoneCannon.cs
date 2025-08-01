@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Weapons
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Rising Phoenix");
+            // DisplayName.SetDefault("Rising Phoenix");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

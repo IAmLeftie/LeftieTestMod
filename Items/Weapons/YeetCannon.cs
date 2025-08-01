@@ -10,9 +10,9 @@ namespace LeftieTestMod.Items.Weapons
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Y.E.E.T.");
-            Tooltip.SetDefault("25% chance to not consume ammo" +
-                "\n\"This &%$#@ empty!\"");
+            // DisplayName.SetDefault("Y.E.E.T.");
+            /* Tooltip.SetDefault("25% chance to not consume ammo" +
+                "\n\"This &%$#@ empty!\""); */
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

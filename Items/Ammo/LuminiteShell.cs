@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Ammo
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("Explodes into smaller shells");
+            // Tooltip.SetDefault("Explodes into smaller shells");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 99;
         }

@@ -13,7 +13,7 @@ namespace LeftieTestMod.Projectiles
     {
 		public override void SetStaticDefaults()
 		{
-			DisplayName.SetDefault("Luminite Cluster Bomb");
+			// DisplayName.SetDefault("Luminite Cluster Bomb");
 			ProjectileID.Sets.TrailCacheLength[Projectile.type] = 2; // The length of old position to be recorded
 			ProjectileID.Sets.TrailingMode[Projectile.type] = 0; // The recording mode
 		}
@@ -49,7 +49,7 @@ namespace LeftieTestMod.Projectiles
 			return true;
 		}
 
-		public override void Kill(int timeLeft)
+		public override void OnKill(int timeLeft)
 		{
 
 			// This code and the similar code above in OnTileCollide spawn dust from the tiles collided with. SoundID.Item10 is the bounce sound you hear.

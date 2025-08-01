@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Weapons
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("The sequel you never knew you needed");
+            // Tooltip.SetDefault("The sequel you never knew you needed");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

@@ -1,0 +1,1044 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\description.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:description.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\leftietestmod.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:leftietestmod.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\build.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:build.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\modplayerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:modplayerinventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\modplayercostume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:modplayercostume.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\leftietestmod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:leftietestmod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\localization\\en-us_mods.leftietestmod.hjson||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:localization\\en-us_mods.leftietestmod.hjson||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\icon.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:icon.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\potatocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\potatocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\npcs\\npcshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:npcs\\npcshop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\accessories\\operatorkitaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\accessories\\operatorkitaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\npcs\\npcloot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:npcs\\npcloot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\conditions\\simpledropcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:conditions\\simpledropcondition.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\accessories\\magicpouchaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\accessories\\magicpouchaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\accessories\\blackpowderaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\accessories\\blackpowderaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\accessories\\annihilatorroundsaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\accessories\\annihilatorroundsaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\accessories\\buccaneerbagaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\accessories\\buccaneerbagaccessory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\yeetcannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\yeetcannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\titaniumautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\titaniumautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\subspaceejector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\subspaceejector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\spudnik2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\spudnik2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\springloadedpistol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\springloadedpistol.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\shroomdragoon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\shroomdragoon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\palladiumautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\palladiumautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\orichalcumautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\orichalcumautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\mythrilautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\mythrilautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\loosecannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\loosecannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\hellstonecannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\hellstonecannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\cobaltautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\cobaltautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\boomeststick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\boomeststick.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\weapons\\adamantiteautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\weapons\\adamantiteautocannon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\consumables\\bakedpotatofood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\consumables\\bakedpotatofood.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\bottledlava.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\bottledlava.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\armor\\shroomitepiratehat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\armor\\shroomitepiratehat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\tinbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\tinbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\tankbuster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\tankbuster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\shrapnelball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\shrapnelball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\potato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\potato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\poisonpotato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\poisonpotato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\nanoshell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\nanoshell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\mortarshell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\mortarshell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\luminiteshell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\luminiteshell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\firepotato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\firepotato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\copperbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\copperbullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\globalprojectilemodifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\globalprojectilemodifications.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\tinbulletprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\tinbulletprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\tankbusterprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\tankbusterprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\shrapnelprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\shrapnelprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\shrapnelballprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\shrapnelballprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\potatoprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\potatoprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\poisonpotatoprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\poisonpotatoprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\nanoshellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\nanoshellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\mortarshellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\mortarshellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\minishellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\minishellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\luminiteshellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\luminiteshellprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\firepotatoprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\firepotatoprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\cannonballprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\cannonballprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\projectiles\\cannonballexplosionprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:projectiles\\cannonballexplosionprojectile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\items\\ammo\\cannonball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:items\\ammo\\cannonball.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|c:\\users\\deanf\\documents\\my games\\terraria\\tmodloader\\modsources\\leftietestmod\\tiles\\potatoherb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3462C4E8-5766-4977-8544-84E41DD7B913}|LeftieTestMod.csproj|solutionrelative:tiles\\potatoherb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "en-US_Mods.LeftieTestMod.hjson",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Localization\\en-US_Mods.LeftieTestMod.hjson",
+              "RelativeDocumentMoniker": "Localization\\en-US_Mods.LeftieTestMod.hjson",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Localization\\en-US_Mods.LeftieTestMod.hjson",
+              "RelativeToolTip": "Localization\\en-US_Mods.LeftieTestMod.hjson",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJ0AAAACAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-08-01T00:25:48.811Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LeftieTestMod",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\LeftieTestMod.csproj",
+              "RelativeDocumentMoniker": "LeftieTestMod.csproj",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\LeftieTestMod.csproj",
+              "RelativeToolTip": "LeftieTestMod.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAQAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-01T01:27:27.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "icon.png",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\icon.png",
+              "RelativeDocumentMoniker": "icon.png",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\icon.png",
+              "RelativeToolTip": "icon.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-08-01T01:22:10.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "description.txt",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\description.txt",
+              "RelativeDocumentMoniker": "description.txt",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\description.txt",
+              "RelativeToolTip": "description.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAACTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-01T01:16:26.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "build.txt",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\build.txt",
+              "RelativeDocumentMoniker": "build.txt",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\build.txt",
+              "RelativeToolTip": "build.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-08-01T01:16:27.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OperatorKitAccessory.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\OperatorKitAccessory.cs",
+              "RelativeDocumentMoniker": "Items\\Accessories\\OperatorKitAccessory.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\OperatorKitAccessory.cs",
+              "RelativeToolTip": "Items\\Accessories\\OperatorKitAccessory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:27:15.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "NPCLoot.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\NPCs\\NPCLoot.cs",
+              "RelativeDocumentMoniker": "NPCs\\NPCLoot.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\NPCs\\NPCLoot.cs",
+              "RelativeToolTip": "NPCs\\NPCLoot.cs",
+              "ViewState": "AQIAACsAAAAAAAAAAAAgwAYAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.114Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NPCShop.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\NPCs\\NPCShop.cs",
+              "RelativeDocumentMoniker": "NPCs\\NPCShop.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\NPCs\\NPCShop.cs",
+              "RelativeToolTip": "NPCs\\NPCShop.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwBYAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:22:48.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LeftieTestMod.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\LeftieTestMod.cs",
+              "RelativeDocumentMoniker": "LeftieTestMod.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\LeftieTestMod.cs",
+              "RelativeToolTip": "LeftieTestMod.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ModPlayerInventory.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\ModPlayerInventory.cs",
+              "RelativeDocumentMoniker": "ModPlayerInventory.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\ModPlayerInventory.cs",
+              "RelativeToolTip": "ModPlayerInventory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAvAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.201Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ModPlayerCostume.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\ModPlayerCostume.cs",
+              "RelativeDocumentMoniker": "ModPlayerCostume.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\ModPlayerCostume.cs",
+              "RelativeToolTip": "ModPlayerCostume.cs",
+              "ViewState": "AQIAAA0BAAAAAAAAAAAcwBQAAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SimpleDropCondition.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Conditions\\SimpleDropCondition.cs",
+              "RelativeDocumentMoniker": "Conditions\\SimpleDropCondition.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Conditions\\SimpleDropCondition.cs",
+              "RelativeToolTip": "Conditions\\SimpleDropCondition.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:10:27.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MagicPouchAccessory.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\MagicPouchAccessory.cs",
+              "RelativeDocumentMoniker": "Items\\Accessories\\MagicPouchAccessory.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\MagicPouchAccessory.cs",
+              "RelativeToolTip": "Items\\Accessories\\MagicPouchAccessory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:27:04.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BlackPowderAccessory.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\BlackPowderAccessory.cs",
+              "RelativeDocumentMoniker": "Items\\Accessories\\BlackPowderAccessory.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\BlackPowderAccessory.cs",
+              "RelativeToolTip": "Items\\Accessories\\BlackPowderAccessory.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABMAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:15:17.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PotatoCannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\PotatoCannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\PotatoCannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\PotatoCannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\PotatoCannon.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:34.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AnnihilatorRoundsAccessory.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\AnnihilatorRoundsAccessory.cs",
+              "RelativeDocumentMoniker": "Items\\Accessories\\AnnihilatorRoundsAccessory.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\AnnihilatorRoundsAccessory.cs",
+              "RelativeToolTip": "Items\\Accessories\\AnnihilatorRoundsAccessory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAABzAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:15:07.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "BuccaneerBagAccessory.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\BuccaneerBagAccessory.cs",
+              "RelativeDocumentMoniker": "Items\\Accessories\\BuccaneerBagAccessory.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Accessories\\BuccaneerBagAccessory.cs",
+              "RelativeToolTip": "Items\\Accessories\\BuccaneerBagAccessory.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAATAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:46:29.66Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "YeetCannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\YeetCannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\YeetCannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\YeetCannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\YeetCannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "TitaniumAutocannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\TitaniumAutocannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\TitaniumAutocannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\TitaniumAutocannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\TitaniumAutocannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACsAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "SubspaceEjector.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\SubspaceEjector.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\SubspaceEjector.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\SubspaceEjector.cs",
+              "RelativeToolTip": "Items\\Weapons\\SubspaceEjector.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Spudnik2.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\Spudnik2.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\Spudnik2.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\Spudnik2.cs",
+              "RelativeToolTip": "Items\\Weapons\\Spudnik2.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:33:07.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "SpringLoadedPistol.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\SpringLoadedPistol.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\SpringLoadedPistol.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\SpringLoadedPistol.cs",
+              "RelativeToolTip": "Items\\Weapons\\SpringLoadedPistol.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:54.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PalladiumAutocannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\PalladiumAutocannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\PalladiumAutocannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\PalladiumAutocannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\PalladiumAutocannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:32.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrichalcumAutocannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\OrichalcumAutocannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\OrichalcumAutocannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\OrichalcumAutocannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\OrichalcumAutocannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:31.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "MythrilAutocannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\MythrilAutocannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\MythrilAutocannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\MythrilAutocannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\MythrilAutocannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:27.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "HellstoneCannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\HellstoneCannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\HellstoneCannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\HellstoneCannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\HellstoneCannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:05.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "CobaltAutocannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\CobaltAutocannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\CobaltAutocannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\CobaltAutocannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\CobaltAutocannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:32:03.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ShroomDragoon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\ShroomDragoon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\ShroomDragoon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\ShroomDragoon.cs",
+              "RelativeToolTip": "Items\\Weapons\\ShroomDragoon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AdamantiteAutocannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\AdamantiteAutocannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\AdamantiteAutocannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\AdamantiteAutocannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\AdamantiteAutocannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T00:31:46.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PoisonPotato.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\PoisonPotato.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\PoisonPotato.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\PoisonPotato.cs",
+              "RelativeToolTip": "Items\\Ammo\\PoisonPotato.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:33.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Potato.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\Potato.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\Potato.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\Potato.cs",
+              "RelativeToolTip": "Items\\Ammo\\Potato.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:37.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ShrapnelBall.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\ShrapnelBall.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\ShrapnelBall.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\ShrapnelBall.cs",
+              "RelativeToolTip": "Items\\Ammo\\ShrapnelBall.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:40.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TankBuster.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\TankBuster.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\TankBuster.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\TankBuster.cs",
+              "RelativeToolTip": "Items\\Ammo\\TankBuster.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:44.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "TinBullet.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\TinBullet.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\TinBullet.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\TinBullet.cs",
+              "RelativeToolTip": "Items\\Ammo\\TinBullet.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACMAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:50.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LooseCannon.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\LooseCannon.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\LooseCannon.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\LooseCannon.cs",
+              "RelativeToolTip": "Items\\Weapons\\LooseCannon.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "NanoShell.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\NanoShell.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\NanoShell.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\NanoShell.cs",
+              "RelativeToolTip": "Items\\Ammo\\NanoShell.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:30.725Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ShroomitePirateHat.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Armor\\ShroomitePirateHat.cs",
+              "RelativeDocumentMoniker": "Items\\Armor\\ShroomitePirateHat.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Armor\\ShroomitePirateHat.cs",
+              "RelativeToolTip": "Items\\Armor\\ShroomitePirateHat.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwA0AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:53:12.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "BoomestStick.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\BoomestStick.cs",
+              "RelativeDocumentMoniker": "Items\\Weapons\\BoomestStick.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Weapons\\BoomestStick.cs",
+              "RelativeToolTip": "Items\\Weapons\\BoomestStick.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MortarShell.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\MortarShell.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\MortarShell.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\MortarShell.cs",
+              "RelativeToolTip": "Items\\Ammo\\MortarShell.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:22.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BottledLava.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\BottledLava.cs",
+              "RelativeDocumentMoniker": "Items\\BottledLava.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\BottledLava.cs",
+              "RelativeToolTip": "Items\\BottledLava.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "BakedPotatoFood.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Consumables\\BakedPotatoFood.cs",
+              "RelativeDocumentMoniker": "Items\\Consumables\\BakedPotatoFood.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Consumables\\BakedPotatoFood.cs",
+              "RelativeToolTip": "Items\\Consumables\\BakedPotatoFood.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LuminiteShell.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\LuminiteShell.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\LuminiteShell.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\LuminiteShell.cs",
+              "RelativeToolTip": "Items\\Ammo\\LuminiteShell.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAxwAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:19.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "FirePotato.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\FirePotato.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\FirePotato.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\FirePotato.cs",
+              "RelativeToolTip": "Items\\Ammo\\FirePotato.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:12.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CopperBullet.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\CopperBullet.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\CopperBullet.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\CopperBullet.cs",
+              "RelativeToolTip": "Items\\Ammo\\CopperBullet.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:54:02.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "TinBulletProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\TinBulletProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\TinBulletProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\TinBulletProjectile.cs",
+              "RelativeToolTip": "Projectiles\\TinBulletProjectile.cs",
+              "ViewState": "AQIAADUAAAAAAAAAAAAwwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:57:37.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "TankBusterProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\TankBusterProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\TankBusterProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\TankBusterProjectile.cs",
+              "RelativeToolTip": "Projectiles\\TankBusterProjectile.cs",
+              "ViewState": "AQIAAFkAAAAAAAAAAAAIwG4AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:57:31.288Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "ShrapnelProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\ShrapnelProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\ShrapnelProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\ShrapnelProjectile.cs",
+              "RelativeToolTip": "Projectiles\\ShrapnelProjectile.cs",
+              "ViewState": "AQIAAEAAAAAAAAAAAAAcwE8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:57:25.757Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "GlobalProjectileModifications.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\GlobalProjectileModifications.cs",
+              "RelativeDocumentMoniker": "Projectiles\\GlobalProjectileModifications.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\GlobalProjectileModifications.cs",
+              "RelativeToolTip": "Projectiles\\GlobalProjectileModifications.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAQwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:56:25.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PotatoProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\PotatoProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\PotatoProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\PotatoProjectile.cs",
+              "RelativeToolTip": "Projectiles\\PotatoProjectile.cs",
+              "ViewState": "AQIAAGQAAAAAAAAAAAAcwHAAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:57:11.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PoisonPotatoProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\PoisonPotatoProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\PoisonPotatoProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\PoisonPotatoProjectile.cs",
+              "RelativeToolTip": "Projectiles\\PoisonPotatoProjectile.cs",
+              "ViewState": "AQIAAGwAAAAAAAAAAAAmwHcAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:57:05.968Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "NanoShellProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\NanoShellProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\NanoShellProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\NanoShellProjectile.cs",
+              "RelativeToolTip": "Projectiles\\NanoShellProjectile.cs",
+              "ViewState": "AQIAANcAAAAAAAAAAAA9wNwAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:56:54.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "MortarShellProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\MortarShellProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\MortarShellProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\MortarShellProjectile.cs",
+              "RelativeToolTip": "Projectiles\\MortarShellProjectile.cs",
+              "ViewState": "AQIAAGUAAAAAAAAAAAAIwHIAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:56:47.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "LuminiteShellProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\LuminiteShellProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\LuminiteShellProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\LuminiteShellProjectile.cs",
+              "RelativeToolTip": "Projectiles\\LuminiteShellProjectile.cs",
+              "ViewState": "AQIAAHkAAAAAAAAAAAA0wI8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:56:31.43Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "FirePotatoProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\FirePotatoProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\FirePotatoProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\FirePotatoProjectile.cs",
+              "RelativeToolTip": "Projectiles\\FirePotatoProjectile.cs",
+              "ViewState": "AQIAAF4AAAAAAAAAAAAcwHcAAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:55:25.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ShrapnelBallProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\ShrapnelBallProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\ShrapnelBallProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\ShrapnelBallProjectile.cs",
+              "RelativeToolTip": "Projectiles\\ShrapnelBallProjectile.cs",
+              "ViewState": "AQIAAGsAAAAAAAAAAAAIwH8AAAAiAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "CannonballProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\CannonballProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\CannonballProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\CannonballProjectile.cs",
+              "RelativeToolTip": "Projectiles\\CannonballProjectile.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:55:19.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CannonballExplosionProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\CannonballExplosionProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\CannonballExplosionProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\CannonballExplosionProjectile.cs",
+              "RelativeToolTip": "Projectiles\\CannonballExplosionProjectile.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:55:14.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MiniShellProjectile.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\MiniShellProjectile.cs",
+              "RelativeDocumentMoniker": "Projectiles\\MiniShellProjectile.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Projectiles\\MiniShellProjectile.cs",
+              "RelativeToolTip": "Projectiles\\MiniShellProjectile.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAIwBAAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "PotatoHerb.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Tiles\\PotatoHerb.cs",
+              "RelativeDocumentMoniker": "Tiles\\PotatoHerb.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Tiles\\PotatoHerb.cs",
+              "RelativeToolTip": "Tiles\\PotatoHerb.cs",
+              "ViewState": "AQIAAFYAAAAAAAAAAAAwwGsAAAADAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:20:24.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "Cannonball.cs",
+              "DocumentMoniker": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\Cannonball.cs",
+              "RelativeDocumentMoniker": "Items\\Ammo\\Cannonball.cs",
+              "ToolTip": "C:\\Users\\deanf\\Documents\\My Games\\Terraria\\tModLoader\\ModSources\\LeftieTestMod\\Items\\Ammo\\Cannonball.cs",
+              "RelativeToolTip": "Items\\Ammo\\Cannonball.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAgwDkAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-31T23:13:05.183Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

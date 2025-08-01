@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Ammo
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("Flies very far");
+            // Tooltip.SetDefault("Flies very far");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 99;
         }

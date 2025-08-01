@@ -9,8 +9,8 @@ namespace LeftieTestMod.Items.Weapons
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Spring-Loaded Pistol");
-            Tooltip.SetDefault("It's like a DIY project!");
+            // DisplayName.SetDefault("Spring-Loaded Pistol");
+            // Tooltip.SetDefault("It's like a DIY project!");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

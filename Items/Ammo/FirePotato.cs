@@ -9,8 +9,8 @@ namespace LeftieTestMod.Items.Ammo
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Diablo Potato");
-            Tooltip.SetDefault("Lights enemies on fire\n\"6.66M on the Scoville scale\"");
+            // DisplayName.SetDefault("Diablo Potato");
+            // Tooltip.SetDefault("Lights enemies on fire\n\"6.66M on the Scoville scale\"");
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 100;
         }
 

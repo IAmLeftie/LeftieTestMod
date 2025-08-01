@@ -9,12 +9,12 @@ namespace LeftieTestMod.Items.Accessories
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Buccaneer's Bag");
-            Tooltip.SetDefault("Increases velocity of cannonballs by 25%" +
+            // DisplayName.SetDefault("Buccaneer's Bag");
+            /* Tooltip.SetDefault("Increases velocity of cannonballs by 25%" +
                 "\nIncreases damage and knockback of cannonballs by 15%" +
                 "\n15% chance not to consume cannonballs" +
                 "\nIncreases handcannon fire speed by 15%" +
-                "\nDoes not stack with its ingredients");
+                "\nDoes not stack with its ingredients"); */
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

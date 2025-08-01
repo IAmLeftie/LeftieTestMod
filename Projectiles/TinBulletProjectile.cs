@@ -11,7 +11,7 @@ namespace LeftieTestMod.Projectiles
     {
 		public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Tin Bullet");
+            // DisplayName.SetDefault("Tin Bullet");
             ProjectileID.Sets.TrailCacheLength[Projectile.type] = 5; // The length of old position to be recorded
             ProjectileID.Sets.TrailingMode[Projectile.type] = 0; // The recording mode
         }
@@ -54,7 +54,7 @@ namespace LeftieTestMod.Projectiles
 			return true;
 		}
 
-		public override void Kill(int timeLeft)
+		public override void OnKill(int timeLeft)
 		{
 			// This code and the similar code above in OnTileCollide spawn dust from the tiles collided with. SoundID.Item10 is the bounce sound you hear.
 			Collision.HitTiles(Projectile.position + Projectile.velocity, Projectile.velocity, Projectile.width, Projectile.height);

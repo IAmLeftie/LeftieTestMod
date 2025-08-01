@@ -9,8 +9,8 @@ namespace LeftieTestMod.Items.Accessories
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Magic Pouch");
-            Tooltip.SetDefault("10% chance not to consume bullets and cannonballs");
+            // DisplayName.SetDefault("Magic Pouch");
+            // Tooltip.SetDefault("10% chance not to consume bullets and cannonballs");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

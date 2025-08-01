@@ -10,13 +10,13 @@ namespace LeftieTestMod.Items.Armor
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Shroomite Corsair");
-            Tooltip.SetDefault("15% increased cannonball damage\n5% increased ranged critical strike chance");
+            // DisplayName.SetDefault("Shroomite Corsair");
+            // Tooltip.SetDefault("15% increased cannonball damage\n5% increased ranged critical strike chance");
             //We increase the actual cannonball damage in the projectiles themselves via ModifyHitNPC
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
 
-            ArmorIDs.Head.Sets.DrawBackHair[Item.headSlot] = true;
+            ArmorIDs.Head.Sets.DrawHatHair[Item.headSlot] = true;
         }
 
         public override void SetDefaults()

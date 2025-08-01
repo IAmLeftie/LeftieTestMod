@@ -11,7 +11,7 @@ namespace LeftieTestMod.Items.Weapons
 
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("A bit impractical right now, but maybe with some upgrades...");
+            // Tooltip.SetDefault("A bit impractical right now, but maybe with some upgrades...");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

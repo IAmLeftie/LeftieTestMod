@@ -11,8 +11,8 @@ namespace LeftieTestMod.Items.Consumables
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Baked Potato");
-            Tooltip.SetDefault("{$CommonItemTooltip.MinorStats}");
+            // DisplayName.SetDefault("Baked Potato");
+            // Tooltip.SetDefault("{$CommonItemTooltip.MinorStats}");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 5;
 

@@ -51,11 +51,11 @@ namespace LeftieTestMod.Items.Ammo
         }
 
         //Increase damage if wearing Shroomite Pirate Hat
-        public override void ModifyHitNPC(Item item, Player player, NPC target, ref int damage, ref float knockBack, ref bool crit)
+        public override void ModifyHitNPC(Item item, Player player, NPC target, ref NPC.HitModifiers modifiers)
         {
             if (Main.player[player.whoAmI].GetModPlayer<ModPlayerCostume>().hasShroomitePirateHat)
             {
-                damage += (int)(damage * 0.15f);
+                item.damage += (int)(item.damage * 0.15f);
             }
         }
     }

@@ -9,8 +9,8 @@ namespace LeftieTestMod.Items.Accessories
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Black Powder");
-            Tooltip.SetDefault("Moderately increases bullet and cannonball\nvelocity");
+            // DisplayName.SetDefault("Black Powder");
+            // Tooltip.SetDefault("Moderately increases bullet and cannonball\nvelocity");
             //Increases both by 20%
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;

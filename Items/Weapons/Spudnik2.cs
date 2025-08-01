@@ -11,8 +11,8 @@ namespace LeftieTestMod.Items.Weapons
 
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Spudnik II");
-            Tooltip.SetDefault("Sends our tubers to the final frontier");
+            // DisplayName.SetDefault("Spudnik II");
+            // Tooltip.SetDefault("Sends our tubers to the final frontier");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Ammo
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("Causes confusion and bounces back after hitting a wall");
+            // Tooltip.SetDefault("Causes confusion and bounces back after hitting a wall");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 99;
         }

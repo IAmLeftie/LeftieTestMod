@@ -9,7 +9,7 @@ namespace LeftieTestMod.Items
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("How is it not melting?");
+            // Tooltip.SetDefault("How is it not melting?");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 30;
         }
@@ -28,7 +28,7 @@ namespace LeftieTestMod.Items
         {
             CreateRecipe()
                 .AddIngredient(ItemID.Bottle)
-                .AddCondition(Recipe.Condition.NearLava)
+                .AddCondition(Condition.NearLava)
                 .Register();
         }
     }

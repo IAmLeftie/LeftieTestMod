@@ -9,8 +9,8 @@ namespace LeftieTestMod.Items.Accessories
     {
         public override void SetStaticDefaults()
         {
-            DisplayName.SetDefault("Annihilator Rounds");
-            Tooltip.SetDefault("Increases damage and knockback of\nbullets and cannonballs by 10%\n\"Raze Hell\"");
+            // DisplayName.SetDefault("Annihilator Rounds");
+            // Tooltip.SetDefault("Increases damage and knockback of\nbullets and cannonballs by 10%\n\"Raze Hell\"");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

@@ -10,7 +10,7 @@ namespace LeftieTestMod.Items.Weapons
     {
         public override void SetStaticDefaults()
         {
-            Tooltip.SetDefault("10% chance to not consume ammo");
+            // Tooltip.SetDefault("10% chance to not consume ammo");
 
             CreativeItemSacrificesCatalog.Instance.SacrificeCountNeededByItemId[Type] = 1;
         }

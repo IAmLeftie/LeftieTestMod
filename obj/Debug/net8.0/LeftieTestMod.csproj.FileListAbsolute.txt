@@ -1,0 +1,6 @@
+C:\Users\deanf\Documents\My Games\Terraria\tModLoader\ModSources\LeftieTestMod\obj\Debug\net8.0\LeftieTestMod.csproj.AssemblyReference.cache
+C:\Users\deanf\Documents\My Games\Terraria\tModLoader\ModSources\LeftieTestMod\obj\Debug\net8.0\LeftieTestMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\deanf\Documents\My Games\Terraria\tModLoader\ModSources\LeftieTestMod\obj\Debug\net8.0\LeftieTestMod.AssemblyInfoInputs.cache
+C:\Users\deanf\Documents\My Games\Terraria\tModLoader\ModSources\LeftieTestMod\obj\Debug\net8.0\LeftieTestMod.AssemblyInfo.cs
+C:\Users\deanf\Documents\My Games\Terraria\tModLoader\ModSources\LeftieTestMod\obj\Debug\net8.0\LeftieTestMod.csproj.CoreCompileInputs.cache
+C:\Users\deanf\Documents\My Games\Terraria\tModLoader\ModSources\LeftieTestMod\obj\Debug\net8.0\LeftieTestMod.sourcelink.json
